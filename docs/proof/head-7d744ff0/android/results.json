@@ -1,0 +1,302 @@
+{
+  "counts": {
+    "draft_number_of_attached_sheets": 42,
+    "pass": true,
+    "typed": "42"
+  },
+  "failures": [],
+  "home": [
+    {
+      "after_text": "1,234.56",
+      "before_text": "1,234.56",
+      "draft": 1234.56,
+      "focused_after": true,
+      "mode": "launcher",
+      "pass": true,
+      "run": 1
+    },
+    {
+      "after_text": "1,234.56",
+      "before_text": "1,234.56",
+      "draft": 1234.56,
+      "focused_after": true,
+      "mode": "recents",
+      "pass": true,
+      "run": 2
+    },
+    {
+      "after_text": "1,234.56",
+      "before_text": "1,234.56",
+      "draft": 1234.56,
+      "focused_after": true,
+      "mode": "launcher",
+      "pass": true,
+      "run": 3
+    },
+    {
+      "after_text": "1,234.56",
+      "before_text": "1,234.56",
+      "draft": 1234.56,
+      "focused_after": true,
+      "mode": "recents",
+      "pass": true,
+      "run": 4
+    },
+    {
+      "after_text": "1,234.56",
+      "before_text": "1,234.56",
+      "draft": 1234.56,
+      "focused_after": true,
+      "mode": "launcher",
+      "pass": true,
+      "run": 5
+    },
+    {
+      "after_text": "1,234.56",
+      "before_text": "1,234.56",
+      "draft": 1234.56,
+      "focused_after": true,
+      "mode": "recents",
+      "pass": true,
+      "run": 6
+    },
+    {
+      "after_text": "1,234.56",
+      "before_text": "1,234.56",
+      "draft": 1234.56,
+      "focused_after": true,
+      "mode": "launcher",
+      "pass": true,
+      "run": 7
+    },
+    {
+      "after_text": "1,234.56",
+      "before_text": "1,234.56",
+      "draft": 1234.56,
+      "focused_after": true,
+      "mode": "recents",
+      "pass": true,
+      "run": 8
+    }
+  ],
+  "pass": true,
+  "placeholders": {
+    "after_probe_draft": 0.0,
+    "typed_zero_left": {
+      "box_accessibility_text": "0.00",
+      "draft": 0.0
+    }
+  },
+  "timing": [
+    {
+      "delay_ms": 100,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 1,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 100,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 2,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 100,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 3,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 100,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 4,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 100,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 5,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 100,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 6,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 100,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 7,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 100,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 8,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 100,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 9,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 100,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 10,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 200,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 1,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 200,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 2,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 200,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 3,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 200,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 4,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 200,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 5,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 200,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 6,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 200,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 7,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 200,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 8,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 200,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 9,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 200,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 10,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 400,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 1,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 400,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 2,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 400,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 3,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 400,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 4,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 400,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 5,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 400,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 6,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 400,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 7,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 400,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 8,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 400,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 9,
+      "typed_text": "1234.56"
+    },
+    {
+      "delay_ms": 400,
+      "draft_creditable_tax_withheld": 1234.56,
+      "pass": true,
+      "run": 10,
+      "typed_text": "1234.56"
+    }
+  ]
+}
