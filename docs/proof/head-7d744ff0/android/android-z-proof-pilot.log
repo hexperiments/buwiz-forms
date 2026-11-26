@@ -1,0 +1,39 @@
+Android Z proof head 7d744ff0
+FAIL typed zero left: draft 8.0
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 1, "typed_text": "1234.56"}
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 2, "typed_text": "1234.56"}
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 3, "typed_text": "1234.56"}
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 4, "typed_text": "1234.56"}
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 5, "typed_text": "1234.56"}
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 6, "typed_text": "1234.56"}
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 7, "typed_text": "1234.56"}
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 8, "typed_text": "1234.56"}
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 9, "typed_text": "1234.56"}
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 10, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 1, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 2, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 3, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 4, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 5, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 6, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 7, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 8, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 9, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 10, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 1, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 2, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 3, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 4, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 5, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 6, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 7, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 134.56, "pass": false, "run": 8, "typed_text": "134.56"}
+FAIL timing 400ms run 8: draft 134.56, typed '134.56'
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 9, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 134.56, "pass": false, "run": 10, "typed_text": "134.56"}
+FAIL timing 400ms run 10: draft 134.56, typed '134.56'
+FAIL home setup: initial fill failed
+FAIL count box: draft 0
+ANDROID_Z_FAIL [{"case": "typed zero left", "detail": "draft 8.0"}, {"case": "timing 400ms run 8", "detail": "draft 134.56, typed '134.56'"}, {"case": "timing 400ms run 10", "detail": "draft 134.56, typed '134.56'"}, {"case": "home setup", "detail": "initial fill failed"}, {"case": "count box", "detail": "draft 0"}]
+home {"after_text": "1,234.56", "before_text": "1,234.56", "draft": 1234.56, "focused_after": true, "mode": "launcher", "pass": true, "run": 1}
+home {"after_text": "1,234.56", "before_text": "1,234.56", "draft": 1234.56, "focused_after": true, "mode": "recents", "pass": true, "run": 2}

@@ -1,0 +1,40 @@
+Android Z proof head 7d744ff0 final; 100/200 ms rows preserved from completed pilot, 400 ms rerun with 500 ms inter-key pacing
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 1, "typed_text": "1234.56"}
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 2, "typed_text": "1234.56"}
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 3, "typed_text": "1234.56"}
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 4, "typed_text": "1234.56"}
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 5, "typed_text": "1234.56"}
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 6, "typed_text": "1234.56"}
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 7, "typed_text": "1234.56"}
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 8, "typed_text": "1234.56"}
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 9, "typed_text": "1234.56"}
+timing {"delay_ms": 100, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 10, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 1, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 2, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 3, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 4, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 5, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 6, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 7, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 8, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 9, "typed_text": "1234.56"}
+timing {"delay_ms": 200, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 10, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 1, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 2, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 3, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 4, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 5, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 6, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 7, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 8, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 9, "typed_text": "1234.56"}
+timing {"delay_ms": 400, "draft_creditable_tax_withheld": 1234.56, "pass": true, "run": 10, "typed_text": "1234.56"}
+home {"after_text": "1,234.56", "before_text": "1,234.56", "draft": 1234.56, "focused_after": true, "mode": "launcher", "pass": true, "run": 1}
+home {"after_text": "1,234.56", "before_text": "1,234.56", "draft": 1234.56, "focused_after": true, "mode": "recents", "pass": true, "run": 2}
+home {"after_text": "1,234.56", "before_text": "1,234.56", "draft": 1234.56, "focused_after": true, "mode": "launcher", "pass": true, "run": 3}
+home {"after_text": "1,234.56", "before_text": "1,234.56", "draft": 1234.56, "focused_after": true, "mode": "recents", "pass": true, "run": 4}
+home {"after_text": "1,234.56", "before_text": "1,234.56", "draft": 1234.56, "focused_after": true, "mode": "launcher", "pass": true, "run": 5}
+home {"after_text": "1,234.56", "before_text": "1,234.56", "draft": 1234.56, "focused_after": true, "mode": "recents", "pass": true, "run": 6}
+home {"after_text": "1,234.56", "before_text": "1,234.56", "draft": 1234.56, "focused_after": true, "mode": "launcher", "pass": true, "run": 7}
+home {"after_text": "1,234.56", "before_text": "1,234.56", "draft": 1234.56, "focused_after": true, "mode": "recents", "pass": true, "run": 8}
+ANDROID_Z_PASS
